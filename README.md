@@ -11,11 +11,12 @@ En este proyecto se realiza un EDA sobre un data set de ventas de la empresa app
 |--- README.md        #Descripción del proyecto
 |--- proyecto_final.ipynb/    #Archivo del análisis de los datos en python
 |--- data-visualitation.pbix/    #Archivo del dashboard y visualización de datos en power bi
-|--- sales.csv/    #Primer archivo .csv del proyecto
-|--- product.csv/    #Segundo archivo .csv
-|--- category.csv/    #Segundo archivo .csv
-|--- stores.csv/    #Segundo archivo .csv
-|--- warranty.csv/    #Segundo archivo .csv
+|--- apple-data/    #Carpeta de datos en bruto
+    |--- sales.csv/    #Primer archivo .csv del proyecto
+    |--- product.csv/    #Segundo archivo .csv
+    |--- category.csv/    #Segundo archivo .csv
+    |--- stores.csv/    #Segundo archivo .csv
+    |--- warranty.csv/    #Segundo archivo .csv
 
 4. Instalación y Requisitos
 
